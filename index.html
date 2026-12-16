@@ -395,9 +395,49 @@
       <button class="gallery-nav prev" onclick="moveGallery('platform-gallery', -1)">&#10094;</button>
       <button class="gallery-nav next" onclick="moveGallery('platform-gallery', 1)">&#10095;</button>
     </div>
-    <a href="https://b3ru.itch.io/lunar-lounge" target="_blank">→ View on Asset Store</a>
+    <a href="https://assetstore.unity.com/packages/tools/game-toolkits/platformgen-324418" target="_blank">→ View on Asset Store</a>
   </div>
 
+  <!-- Viewer 3D -->
+  <div class="project-card">
+    <div class="badge">University project</div>
+    <h3>OpenGL 3D scene editor</h3>
+    <p>For our graphics programming university course, we made a 3D scene editor with OpenGL.</p>
+    
+    <div class="gallery-container" id="3dv-gallery">
+      <div class="gallery-wrapper">
+        <div class="gallery-item active">
+          <img src="images/3dv.png" alt="PlatformGen preview image">
+        </div>
+        <div class="gallery-item">
+          <img src="images/pt1.png" alt="PlatformGen image">
+        </div>
+        <div class="gallery-item">
+          <img src="images/pt2.png" alt="PlatformGen image">
+        </div>
+      </div>
+      
+      <button class="gallery-nav prev" onclick="moveGallery('3dv-gallery', -1)">&#10094;</button>
+      <button class="gallery-nav next" onclick="moveGallery('3dv-gallery', 1)">&#10095;</button>
+    </div>
+
+      <h4 class="section-subtitle">Main Programming Contributions</h4>
+      <div class="contribution-grid">
+        <div class="contribution-item">
+          <h4>Scene Graph & Transformations</h4>
+          <p>Developed a hierarchical scene graph with parent-child transformations (translation, rotation and scale), editable in real time through an inspector panel.</p>
+        </div>
+        <div class="contribution-item">
+          <h4>Camera System</h4>
+          <p>Built a free-moving main camera with adjustable field of view and clipping planes, handling its view and projection matrices. Added support for multiple perspective and orthographic cameras with a preview window.</p>
+        </div>
+        <div class="contribution-item">
+          <h4>Ray Tracing & Rendering</h4>
+          <p>Implemented shader-based ray tracing with plane, sphere and cube intersections, reflection, refraction and shadows. Added Monte Carlo path tracing with frame accumulation for global illumination.</p>
+        </div>
+      </div>
+    
+  </div>
 </section>
 
 <section>
